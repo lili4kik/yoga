@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Студия йоги - авторские туры в горы Азии</title>
+  </head>
+
+  <body>
+    <div class="site-wrapper">
+      <header class="header" id="myHeader">
+        <div class="container header__inner">
+          <a href="#" class="logo">Студия йоги</a>
+          <div class="burger" onclick="toggleMenu()">☰</div>
+          <nav class="nav" id="myNav">
+            <!-- <a href="#about" class="nav__link">О студии</a> -->
+            <a href="#directions" class="nav__link" onclick="closeMenu()"
+              >Направления</a
+            >
+            <a href="#teachers" class="nav__link" onclick="closeMenu()"
+              >Преподаватели</a
+            >
+            <a href="#pricing" class="nav__link" onclick="closeMenu()">Прайс</a>
+            <a href="#practices" class="nav__link" onclick="closeMenu()"
+              >Туры</a
+            >
+            <a href="#contacts" class="nav__link" onclick="closeMenu()"
+              >Контакты</a
+            >
+          </nav>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="container hero__content">
+            <div class="hero__text">
+              <h1 class="hero__title">Студия йоги</h1>
+              <p class="hero__subtitle">Авторские туры</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- студия -->
+        <section id="about" class="about">
+          <div class="container about__inner">
+            <h2>О студии</h2>
+            <p>
+              Мы — пространство, где практика йоги соединяется с путешествиями.
+              Наши инструкторы проводят авторские туры в самые энергетические
+              места Азии.
+            </p>
+            <div class="about__features">
+              <span>🧘‍♀️ Ежедневная практика</span>
+              <span>⛰️ Горы и природа</span>
+              <span>✈️ Авторские туры</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Направления -->
+        <section id="directions" class="directions">
+          <div class="container">
+            <h2 class="directions__main-title">Наши направления</h2>
+            <p class="directions__subtitle">
+              Найдите свою практику. Каждое занятие ведет опытный преподаватель.
+            </p>
+
+            <div class="directions__grid">
+              <!-- Карточка 1: Хатха -->
+              <div class="direction-card">
+                <!-- Когда будут твои картинки, заменим этот div на: <img src="img/icon-hatha.png" class="direction-card__icon" alt="Хатха"> -->
+                <img
+                  src="https://avatars.mds.yandex.net/i?id=b662a5ab9c82b5dc612055baaf52863b_l-5222242-images-thumbs&n=13"
+                  alt="Хатха-йога"
+                  class="direction-card__icon"
+                />
+                <h3 class="direction-card__title">Хатха-йога</h3>
+                <span class="direction-card__slogan">Учимся слушать тело</span>
+                <p class="direction-card__desc">
+                  Перестаньте бежать. В Хатхе мы замедляемся, учимся дышать
+                  глубоко и выстраиваем асаны без гонки за результатом. Идеально
+                  для тех, кто устал от суеты.
+                </p>
+                <span class="direction-card__time">⏱ 90 минут</span>
+              </div>
+
+              <!-- Карточка 2: Виньяса -->
+              <div class="direction-card">
+                <img
+                  src="https://avatars.mds.yandex.net/i?id=1ae87228c4f0de2f50dc76aa3a817e06d9b21a9b-5132586-images-thumbs&n=13"
+                  alt="Виньяса"
+                  class="direction-card__icon"
+                />
+                <h3 class="direction-card__title">Виньяса</h3>
+                <span class="direction-card__slogan">Движение и дыхание</span>
+                <p class="direction-card__desc">
+                  Для тех, кто хочет энергию! Это плавная последовательность поз
+                  под музыку. Вы вспотеете, почувствуете, как работает каждая
+                  мышца, и выйдете из зала с ощущением, что вас «перезагрузили».
+                </p>
+                <span class="direction-card__time">⏱ 90 минут</span>
+              </div>
+              <!-- Карточка 3-->
+              <div class="direction-card">
+                <img
+                  src="https://static.vecteezy.com/system/resources/thumbnails/047/446/847/small_2x/yoga-meditation-mindfulness-silhouette-free-vector.jpg"
+                  alt="Инь-йога"
+                  class="direction-card__icon"
+                />
+                <h3 class="direction-card__title">Инь-йога</h3>
+                <span class="direction-card__slogan"
+                  >Спасение для уставших</span
+                >
+                <p class="direction-card__desc">
+                  Позы держатся по 3-5 минут, чтобы добраться до самых глубоких
+                  слоев мышц и связок. Если вы весь день сидите за компьютером и
+                  чувствуете напряжение в шее — вам сюда.
+                </p>
+                <span class="direction-card__time">⏱ 90 минут</span>
+              </div>
+
+              <!-- Карточка 4-->
+              <div class="direction-card">
+                <img
+                  src="https://i.pinimg.com/736x/c6/e0/a5/c6e0a58b372a1a6141f6f8f5ed494733.jpg"
+                  alt="Медитация"
+                  class="direction-card__icon"
+                />
+                <h3 class="direction-card__title">Медитация</h3>
+                <span class="direction-card__slogan">Ясность ума</span>
+                <p class="direction-card__desc">
+                  Работа с дыханием. Техники, которые помогают остановить
+                  внутренний диалог, снизить тревожность и научиться
+                  концентрироваться на «здесь и сейчас».
+                </p>
+                <span class="direction-card__time">⏱ 60 минут</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Преподаватели -->
+        <section id="teachers" class="teachers">
+          <div class="container">
+            <h2 class="teachers__main-title">Наши преподаватели</h2>
+            <p class="teachers__subtitle">
+              Люди, которые помогут вам найти свой путь в йоге.
+            </p>
+
+            <div class="teachers__list">
+              <!-- 1 -->
+              <div class="teacher-row">
+                <img
+                  src="https://avatars.mds.yandex.net/i?id=4ac407e95cbd8e84aad55061de94027f_l-5451357-images-thumbs&n=13"
+                  alt="Анна"
+                  class="teacher-row__img"
+                />
+                <div class="teacher-row__content">
+                  <h3 class="teacher-row__name">Анна</h3>
+                  <span class="teacher-row__role">Хатха-йога</span>
+                  <p class="teacher-row__desc">
+                    «Йога — это не про то, как сильно вы можете согнуться, а про
+                    то, что вы узнаете о себе, пока пытаетесь это сделать. На
+                    моих занятиях мы не гонимся за идеальной формой, мы слушаем
+                    свое тело».
+                  </p>
+                </div>
+              </div>
+
+              <!-- 2 -->
+              <div class="teacher-row">
+                <img
+                  src="https://avatars.mds.yandex.net/i?id=4ac407e95cbd8e84aad55061de94027f_l-5451357-images-thumbs&n=13"
+                  alt="Мария"
+                  class="teacher-row__img"
+                />
+                <div class="teacher-row__content">
+                  <h3 class="teacher-row__name">Мария</h3>
+                  <span class="teacher-row__role">Виньяса</span>
+                  <p class="teacher-row__desc">
+                    «На моих занятиях мы совмещаем дыхание и движение. Вы уйдете
+                    с коврика с чувством, что ваше тело — это ваш лучший друг. Я
+                    помогу вам найти баланс между силой и расслаблением».
+                  </p>
+                </div>
+              </div>
+
+              <!-- 3 -->
+              <div class="teacher-row">
+                <img
+                  src="https://avatars.mds.yandex.net/i?id=4ac407e95cbd8e84aad55061de94027f_l-5451357-images-thumbs&n=13"
+                  alt="Елена"
+                  class="teacher-row__img"
+                />
+                <div class="teacher-row__content">
+                  <h3 class="teacher-row__name">Елена</h3>
+                  <span class="teacher-row__role">Инь-йога</span>
+                  <p class="teacher-row__desc">
+                    «Специализируюсь на мягких практиках. Помогу расслабить
+                    спину после рабочего дня и избавиться от зажимов. Инь-йога —
+                    это про то, чтобы замедлиться и наконец-то выдохнуть».
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="pricing" class="pricing">
+          <div class="container">
+            <h2>Абонименты и цены</h2>
+            <div class="pricing__slider">
+              <div class="pricing-card">
+                <span class="pricing-card__category">Разово</span>
+                <h3 class="pricing-card__title">Разовое занятие</h3>
+                <p class="pricing-card__desc">
+                  Идеально, чтобы познакомится со студией и преподователям.
+                </p>
+                <div class="pricing-card__bottom">
+                  <div class="pricing-card__price">500 ₽</div>
+                  <span class="pricing-card__time">2 часа</span>
+                  <a href="#contacts" class="pricing-card__btn">Записатся</a>
+                </div>
+              </div>
+
+              <!-- Карточка 2 -->
+              <div class="pricing-card pricing-card--accent">
+                <div class="pricing-card__badge">Наш выбор</div>
+                <span class="pricing-card__category">Месец</span>
+                <h3 class="pricing-card__title">Абонимент на месец</h3>
+                <p class="pricing-card__desc">
+                  Регулярная практика для тела и ума. 10 лыбых зынятий.
+                </p>
+                <div class="pricing-card__bottom">
+                  <div class="pricing-card__price">от 7 000 ₽</div>
+                  <span class="pricing-card__time">8 занятий</span>
+                  <a
+                    href="#contacts"
+                    class="pricing-card__btn pricing-card__btn--dark"
+                    >Купить</a
+                  >
+                </div>
+              </div>
+              <!-- карточка 3 -->
+              <div class="pricing-card">
+                <span class="pricing-card__category">Год</span>
+                <h3 class="pricing-card__title">Годовой безлимит</h3>
+                <p class="pricing-card__desc">
+                  Для тех, кто выбрал йогу как образ жизни. Без ограничений.
+                </p>
+                <div class="pricing-card__bottom">
+                  <div class="pricing-card__price">от 60 000 ₽</div>
+                  <span class="pricing-card__time">12 месяцев</span>
+                  <a href="#contacts" class="pricing-card__btn">Оформить</a>
+                </div>
+              </div>
+
+              <!-- Карточка 4 -->
+              <div class="pricing-card">
+                <span class="pricing-card__category">Тур</span>
+                <h3 class="pricing-card__title">Йога-тур</h3>
+                <p class="pricing-card__desc">
+                  Путишествие в горы Азии с ежедневной практикой и экскурсиями.
+                </p>
+                <div class="pricing-card__bottom">
+                  <div class="pricing-card__price">от 80 000 ₽</div>
+                  <span class="pricing-card__time">7-10 дней</span>
+                  <a href="#contacts" class="pricing-card__btn">Обсудить</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- блог -->
+        <section id="practices" class="practices">
+          <div class="container">
+            <div class="practices__banner">
+              <h2>География наших практик</h2>
+              <p>
+                Йога в горах - это не просто упражнения. Это настройка на ритм
+                природы. Узнайте больше о местах, куда мы отправляемся, и их
+                энергетике.
+              </p>
+              <a href="#practices-modal" class="practices__btn"
+                >Узнать о местах силы</a
+              >
+            </div>
+            <div id="practices-modal" class="modal">
+              <a href="#practices" class="modal__overlay"></a>
+              <div class="modal__content modal__content--long">
+                <a href="#practices" class="modal__close">&times;</a>
+                <h2 class="modal__title">География наших практик</h2>
+                <article class="modal-article">
+                  <h3>1. Ущелье Тайшань, Китай</h3>
+                  <img
+                    src="https://avatars.mds.yandex.net/i?id=2df61450db17be9df8a62454c6bd33b8_l-4576178-images-thumbs&n=13"
+                    alt="Тайшань"
+                  />
+                  <p>
+                    Гора Тайшань - одна из 5 священных гор Китая. Здесь мы
+                    практикуем дыхательные техники на рассвете, когда облака
+                    расступаются перед вершинами. Программа включает в себя
+                    ежедневную Хатха-йогу и медитации в древних храмах,
+                    расположенных прямо на склонах.
+                  </p>
+                </article>
+
+                <article class="modal-article">
+                  <h3>2. Дзен-храмы Киото, Япония</h3>
+                  <img
+                    src="https://avatars.mds.yandex.net/i?id=aeff5fc8bceb42ee841dd16939d6c983_l-5239342-images-thumbs&n=13"
+                    alt="Киото"
+                  />
+                  <p>
+                    Япония учит нас тишине и созерцанию. В наших турах в Киото
+                    мы практикуем дзен-медитацию в старинных храмах. Вы
+                    научитесь находить гармонию в простых вещах, пить чай в
+                    тишине и слушать звук ветра в бамбуковых рощах.
+                  </p>
+                </article>
+                <article class="modal-article">
+                  <h3>3. Горные монастыри Сораксан, Корея</h3>
+                  <img
+                    src="https://avatars.mds.yandex.net/i?id=ad7593bb580fa0be6f4680eafa1a143b_l-5433135-images-thumbs&n=13"
+                    alt="Сораксан"
+                  />
+                  <p>
+                    Национальный парк Сораксан славится своими гранитными пиками
+                    и кристально чистым воздухом. Наши практики здесь направлены
+                    на перезагрузку и восстановление ресурса. Утренняя йога с
+                    видом на горы и океан, вечерние ритуалы очищения и
+                    традиционная корейская кухня.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- отзывы -->
+        <section id="reviews" class="reviews">
+          <div class="container">
+            <h2 class="reviews__main-title">Отзывы наших гостей</h2>
+            <div class="reviews__grid">
+              <!-- 1  -->
+              <div class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__avatar">А</div>
+                  <div class="review-card__info">
+                    <span class="review-card__name">Анна</span>
+                    <span class="review-card__role">Тур в Китай</span>
+                  </div>
+                </div>
+                <div class="review-card__stars">★★★★★</div>
+                <p class="review-card__text">
+                  Это была лучшая поездка в моей жизни! Йога в горах меняет
+                  сознание. Организация на высшем уровне, а энергетика этих мест
+                  просто невероятная.
+                </p>
+              </div>
+              <!-- 2 -->
+              <div class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__avatar">М</div>
+                  <div class="review-card__info">
+                    <span class="review-card__name">Мария</span>
+                    <span class="review-card__role">Тур в Японию</span>
+                  </div>
+                </div>
+                <div class="review-card__stars">★★★★★</div>
+                <p class="review-card__text">
+                  Профессиональные преподователи и невероятная атмосфера. В
+                  Японии я впервые поняла, что такое настоящая тишина и дзен.
+                  Спасибо студии за этот опыт!
+                </p>
+              </div>
+              <!-- 3 -->
+              <div class="review-card">
+                <div class="review-card__header">
+                  <div class="review-card__avatar">C</div>
+                  <div class="review-card__info">
+                    <span class="review-card__name">Светлана</span>
+                    <span class="review-card__role">Тур в Корею</span>
+                  </div>
+                </div>
+                <div class="review-card__stars">★★★★★</div>
+                <p class="review-card__text">
+                  Отличная перезагрузка! Утренняя йога с видом на горы - это
+                  что-то волшебное. Единственное, хотелось бы чуть больше
+                  свободного времени для прогулок.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="contacts" class="contacts">
+          <div class="container contacts__inner">
+            <div class="contacts__info">
+              <h2>Свяжитесь с нами</h2>
+              <p class="contacts__desc">
+                Остались вопросы о турах или расписании? Напишите нам, и мы с
+                радостью ответим!
+              </p>
+
+              <div class="contacts__details">
+                <p><strong>Адрес:</strong> г. Москва, ул. Гармонии, д. 12</p>
+                <p><strong>Телефон:</strong> +7 (999) 123-45-67</p>
+                <p><strong>Почта:</strong> hello@yoga-asia.ru</p>
+              </div>
+
+              <div class="contacts__socials">
+                <a href="#" class="contacts__social-link">Telegram</a>
+                <a href="#" class="contacts__social-link">WhatsApp</a>
+                <a href="#" class="contacts__social-link">Instagram</a>
+              </div>
+            </div>
+
+            <div class="contacts__form-card">
+              <h3>Записаться на практику</h3>
+              <p>Оставьте свои данные, и мы свяжемся с вами.</p>
+
+              <form action="#" class="contacts__form" id="myForm">
+                <input
+                  type="text"
+                  placeholder="Ваше имя"
+                  required
+                  class="contacts__input"
+                  id="userName"
+                />
+                <input
+                  type="tel"
+                  placeholder="Ваш телефон"
+                  required
+                  class="contacts__input"
+                />
+                <button
+                  type="button"
+                  onclick="sendForm()"
+                  class="contacts__submit-btn"
+                >
+                  Отправить заявку
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- подвал -->
+      <footer class="footer">
+        <div class="container footer__inner">
+          <div class="footer__brand">
+            <a href="#" class="footer__logo">Yoga Asia</a>
+            <p class="footer__slogan">Практика, которая меняет жизнь.</p>
+          </div>
+
+          <div class="footer__contacts">
+            <h3>Контакты</h3>
+            <p>г. Москва, ул. Гармонии, д. 12</p>
+            <p>+7 (999) 123-45-67</p>
+            <p>hello@yoga-asia.ru</p>
+          </div>
+
+          <div class="footer__socials">
+            <h3>Мы в сети</h3>
+            <a href="#" class="footer__social-link">Telegram</a>
+            <a href="#" class="footer__social-link">WhatsApp</a>
+            <a href="#" class="footer__social-link">Instagram</a>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="container">
+            <p>
+              © <span id="year"></span> Студия йоги. Все права
+              защищены.
+            </p>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
