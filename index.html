@@ -228,8 +228,8 @@
               <!-- Карточка 2 -->
               <div class="pricing-card pricing-card--accent">
                 <div class="pricing-card__badge">Наш выбор</div>
-                <span class="pricing-card__category">Месец</span>
-                <h3 class="pricing-card__title">Абонимент на месец</h3>
+                <span class="pricing-card__category">Месяц</span>
+                <h3 class="pricing-card__title">Абонимент на месяц</h3>
                 <p class="pricing-card__desc">
                   Регулярная практика для тела и ума. 10 лыбых зынятий.
                 </p>
@@ -427,16 +427,23 @@
                 <input
                   type="text"
                   placeholder="Ваше имя"
-                  required
+             
                   class="contacts__input"
                   id="userName"
                 />
+
+                <span id="nameError" class="contacts__error"></span>
+
                 <input
                   type="tel"
                   placeholder="Ваш телефон"
-                  required
+                  
                   class="contacts__input"
+                  id="userPhone"
                 />
+
+                <span id="phoneError" class="contacts__error"></span>
+
                 <button
                   type="button"
                   onclick="sendForm()"
@@ -475,10 +482,7 @@
 
         <div class="footer__bottom">
           <div class="container">
-            <p>
-              © <span id="year"></span> Студия йоги. Все права
-              защищены.
-            </p>
+            <p>© <span id="year"></span> Студия йоги. Все права защищены.</p>
           </div>
         </div>
       </footer>

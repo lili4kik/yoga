@@ -347,11 +347,28 @@ body {
   padding-bottom: 20px;
   scrollbar-width: none;
   -webkit-overflow-scrolling: touch;
-  touch-action: pan-x;
+  touch-action: pan-y;
+  scrollbar-width: thin;
+  scrollbar-color: #a3c2b8 #f0f0f0;
 }
 
 .pricing__slider::-webkit-scrollbar {
   display: none;
+  height: 6px;
+}
+
+.pricing__slider::-webkit-scrollbar-track {
+  background-color: #f0f0f0;
+  border-radius: 10px;
+}
+
+.pricing__slider::-webkit-scrollbar-thumb {
+  background-color: #a3c2b8;
+  border-radius: 10px;
+}
+
+.pricing__slider::-webkit-scrollbar-thumb:hover {
+  background-color: #0a1c16;
 }
 
 .pricing-card {
@@ -817,6 +834,22 @@ body {
 
 .contacts__submit-btn:hover {
   background-color: #ffffff;
+}
+
+.contacts__error {
+  display: none;
+  color: #ff8a8a;
+  font-size: 13px;
+  text-align: left;
+  margin-top: -8px;
+}
+
+.contacts__error.show {
+  display: block;
+}
+
+.contacts__input--error {
+  border-color: #ff8a8a;
 }
 
 /* ========== ПОДВАЛ ========== */
